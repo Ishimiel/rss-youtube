@@ -1,10 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T04:40:14.954Z</id>
+    <id>urn:2026-12-07T04:58:06.604Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T04:40:14.954Z</updated>
+    <updated>2026-12-07T04:58:06.604Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Surprising Technology Inside This Tool 😲]]></title>
+        <id>https://www.youtube.com/shorts/8lAXWF42aUo</id>
+        <link href="https://www.youtube.com/shorts/8lAXWF42aUo"/>
+        <updated>2026-12-06T15:00:11.000Z</updated>
+        <summary type="html"><![CDATA[Join Our FREE Online CNC Machining Academies:https://titansofcncacademy.comPurchase Machine Tools Here:https://titansofcnc.com/collections/machine-toolsJoin ...]]></summary>
+        <author>
+            <name>TITANS of CNC MACHINING</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside the World's Largest Battery-Powered Ship]]></title>
+        <id>https://www.youtube.com/shorts/AAYIILU3bPg</id>
+        <link href="https://www.youtube.com/shorts/AAYIILU3bPg"/>
+        <updated>2026-12-06T09:00:34.000Z</updated>
+        <summary type="html"><![CDATA[This is the largest battery-powered ship ever built. China Zorrilla is a 130-metre aluminium catamaran that carries up to 2,100 passengers and 225 vehicles a...]]></summary>
+        <author>
+            <name>Interesting Engineering</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Giant Australian electric ferry hits the Río de la Plata: Making the world largest electric ship]]></title>
+        <id>https://www.youtube.com/watch?v=iIRkS1psB9Y</id>
+        <link href="https://www.youtube.com/watch?v=iIRkS1psB9Y"/>
+        <updated>2026-12-06T09:00:15.000Z</updated>
+        <author>
+            <name>Interesting Engineering</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How To “Accidentally” Sabotage The Government]]></title>
         <id>https://www.youtube.com/shorts/SJNw4693JfE</id>
@@ -830,16 +859,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Machining Deep Cut 😁]]></title>
-        <id>https://www.youtube.com/shorts/AUL4OTVZtqA</id>
-        <link href="https://www.youtube.com/shorts/AUL4OTVZtqA"/>
-        <updated>2026-11-23T15:00:37.000Z</updated>
-        <summary type="html"><![CDATA[Register for Boombastic 2026:https://boombastic.titansofcnc.com/boom26Join The #1 Manufacturing Social App:https://mfgconnect.com/Get the MFG Connect app her...]]></summary>
-        <author>
-            <name>TITANS of CNC MACHINING</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[New Weather Balloons Are MINDBLOWING - Smarter Every Day 318]]></title>
         <id>https://www.youtube.com/watch?v=J5xUnREwFhw</id>
         <link href="https://www.youtube.com/watch?v=J5xUnREwFhw"/>
@@ -981,16 +1000,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Lishi 2-in-1: The tiny tool that picks a lock and reads its key]]></title>
-        <id>https://www.youtube.com/shorts/xZ4mXkj_KGM</id>
-        <link href="https://www.youtube.com/shorts/xZ4mXkj_KGM"/>
-        <updated>2026-11-19T23:00:23.000Z</updated>
-        <summary type="html"><![CDATA[The Lishi 2-in-1 is a locksmith tool that picks a lock and then decodes it, reading the depth of each wafer or pin from a scale on its body so a new key can ...]]></summary>
-        <author>
-            <name>Interesting Engineering</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[How Many People Can You Feed with a Dollar?]]></title>
         <id>https://www.youtube.com/shorts/39Hc0MZtE4w</id>
         <link href="https://www.youtube.com/shorts/39Hc0MZtE4w"/>
@@ -1017,16 +1026,6 @@
         <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>World Science Festival</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI teaches a 5-ton John Deere loader to balance, spin and drive on two wheels]]></title>
-        <id>https://www.youtube.com/shorts/YeDUlPtNCZo</id>
-        <link href="https://www.youtube.com/shorts/YeDUlPtNCZo"/>
-        <updated>2026-11-18T19:30:22.000Z</updated>
-        <summary type="html"><![CDATA[Researchers at ETH Zurich's Robotic Systems Lab, with John Deere's Blue River Technology, Gravis Robotics and Intel, used reinforcement learning in simulatio...]]></summary>
-        <author>
-            <name>Interesting Engineering</name>
         </author>
     </entry>
     <entry>
@@ -2636,15 +2635,6 @@
         <updated>2026-09-11T11:14:32.000Z</updated>
         <author>
             <name>NinjaCakeAssassin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Intersections of Convex Sets are Convex]]></title>
-        <id>https://www.youtube.com/watch?v=npVcj7AJRcg</id>
-        <link href="https://www.youtube.com/watch?v=npVcj7AJRcg"/>
-        <updated>2026-09-08T15:15:15.000Z</updated>
-        <author>
-            <name>Steve Brunton</name>
         </author>
     </entry>
 </feed>
