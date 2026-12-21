@@ -1,10 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-20T02:40:47.014Z</id>
+    <id>urn:2026-12-21T02:56:53.751Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T02:40:47.014Z</updated>
+    <updated>2026-12-21T02:56:53.751Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Watch Starship Flight 16 Launch and Booster Catch(?)]]></title>
+        <id>https://www.youtube.com/watch?v=fMIxeBzASrA</id>
+        <link href="https://www.youtube.com/watch?v=fMIxeBzASrA"/>
+        <updated>2026-12-20T22:05:09.000Z</updated>
+        <author>
+            <name>Everyday Astronaut</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)]]></title>
+        <id>https://www.youtube.com/watch?v=4JHyMzjx-o4</id>
+        <link href="https://www.youtube.com/watch?v=4JHyMzjx-o4"/>
+        <updated>2026-12-20T21:28:22.000Z</updated>
+        <author>
+            <name>Everyday Astronaut</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can Starship Launch From Starbase But Land In Florida?]]></title>
+        <id>https://www.youtube.com/watch?v=di0BOeoQ3dY</id>
+        <link href="https://www.youtube.com/watch?v=di0BOeoQ3dY"/>
+        <updated>2026-12-20T18:00:28.000Z</updated>
+        <author>
+            <name>Everyday Astronaut</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Smarter Way to Hold Parts]]></title>
+        <id>https://www.youtube.com/shorts/o_-Rt2p06wE</id>
+        <link href="https://www.youtube.com/shorts/o_-Rt2p06wE"/>
+        <updated>2026-12-20T15:00:33.000Z</updated>
+        <summary type="html"><![CDATA[Learn more about Swiss Modular: https://titansofcnc.com/collections/swiss-modular-workholdingJoin Our FREE Online CNC Machining Academies:https://titansofcnc...]]></summary>
+        <author>
+            <name>TITANS of CNC MACHINING</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How do you make an #IMAX #camera quiet enough to record dialogue? #keighley #blimp #christophernolan]]></title>
+        <id>https://www.youtube.com/shorts/bx56omPA86k</id>
+        <link href="https://www.youtube.com/shorts/bx56omPA86k"/>
+        <updated>2026-12-20T15:00:14.000Z</updated>
+        <summary type="html"><![CDATA[------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...]]></summary>
+        <author>
+            <name>Business Insider</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cold War Ghosts in Earth Orbit]]></title>
+        <id>https://www.youtube.com/shorts/aKznO1RwMVE</id>
+        <link href="https://www.youtube.com/shorts/aKznO1RwMVE"/>
+        <updated>2026-12-20T14:20:31.000Z</updated>
+        <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
+        <author>
+            <name>Real Engineering</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Easiest Science Experiment Ever]]></title>
+        <id>https://www.youtube.com/shorts/TDgLwjbBj2w</id>
+        <link href="https://www.youtube.com/shorts/TDgLwjbBj2w"/>
+        <updated>2026-12-20T14:00:05.000Z</updated>
+        <summary type="html"><![CDATA[Check out more of Dianna's holiday experiments in her full video! FULL VIDEO - https://youtu.be/SwTiPRpjtNkSupport Physics Girl videos → https://www.patreon....]]></summary>
+        <author>
+            <name>Physics Girl</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Carbon Capture: Real Climate Fix or Expensive Distraction?]]></title>
+        <id>https://www.youtube.com/watch?v=9uBrue1ySQc</id>
+        <link href="https://www.youtube.com/watch?v=9uBrue1ySQc"/>
+        <updated>2026-12-20T09:00:35.000Z</updated>
+        <author>
+            <name>Interesting Engineering</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What's the point of carbon capture?]]></title>
+        <id>https://www.youtube.com/shorts/0W5UYBzktDs</id>
+        <link href="https://www.youtube.com/shorts/0W5UYBzktDs"/>
+        <updated>2026-12-20T09:00:05.000Z</updated>
+        <summary type="html"><![CDATA[Iceland’s Mammoth was designed to capture 36,000 tonnes of CO₂ annually but removed just 675 in the first half of 2026. Is carbon capture a real climate solu...]]></summary>
+        <author>
+            <name>Interesting Engineering</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Year Mathematics Changed Forever]]></title>
         <id>https://www.youtube.com/watch?v=PFJg8_-cTds</id>
@@ -85,15 +171,6 @@
         <id>https://www.youtube.com/watch?v=Atc9VPrTp7Q</id>
         <link href="https://www.youtube.com/watch?v=Atc9VPrTp7Q"/>
         <updated>2026-12-19T06:00:04.000Z</updated>
-        <author>
-            <name>Everyday Astronaut</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[4K] Watch Starship Flight 16 Launch and Booster Catch(?)]]></title>
-        <id>https://www.youtube.com/watch?v=4JHyMzjx-o4</id>
-        <link href="https://www.youtube.com/watch?v=4JHyMzjx-o4"/>
-        <updated>2026-12-19T05:56:48.000Z</updated>
         <author>
             <name>Everyday Astronaut</name>
         </author>
@@ -343,16 +420,6 @@
         <id>https://www.youtube.com/watch?v=Yh1oYx2yPYI</id>
         <link href="https://www.youtube.com/watch?v=Yh1oYx2yPYI"/>
         <updated>2026-12-15T21:16:07.000Z</updated>
-        <author>
-            <name>Business Insider</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This #BuddytheElf #impersonator expects to make over $80K in one #holiday season. #sidehustles]]></title>
-        <id>https://www.youtube.com/shorts/MUYt6PB6pIg</id>
-        <link href="https://www.youtube.com/shorts/MUYt6PB6pIg"/>
-        <updated>2026-12-15T20:57:29.000Z</updated>
-        <summary type="html"><![CDATA[------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...]]></summary>
         <author>
             <name>Business Insider</name>
         </author>
@@ -640,16 +707,6 @@
         <summary type="html"><![CDATA[Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.]]></summary>
         <author>
             <name>Real Engineering</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Secret to Perfect Tool Balance]]></title>
-        <id>https://www.youtube.com/shorts/pY8zf6XTbJg</id>
-        <link href="https://www.youtube.com/shorts/pY8zf6XTbJg"/>
-        <updated>2026-12-08T16:00:10.000Z</updated>
-        <summary type="html"><![CDATA[Join Our FREE Online CNC Machining Academies:https://titansofcncacademy.comPurchase Machine Tools Here:https://titansofcnc.com/collections/machine-toolsJoin ...]]></summary>
-        <author>
-            <name>TITANS of CNC MACHINING</name>
         </author>
     </entry>
     <entry>
@@ -1320,25 +1377,6 @@
         <updated>2026-11-22T14:44:27.000Z</updated>
         <author>
             <name>Pioneer Works</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ITER vs SPARC vs TAE vs China: Who Gets Fusion First?]]></title>
-        <id>https://www.youtube.com/watch?v=231oVeCt-WA</id>
-        <link href="https://www.youtube.com/watch?v=231oVeCt-WA"/>
-        <updated>2026-11-22T09:00:15.000Z</updated>
-        <author>
-            <name>Interesting Engineering</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The race for fusion: Inside the leading companies]]></title>
-        <id>https://www.youtube.com/shorts/ncVEmnF1d7s</id>
-        <link href="https://www.youtube.com/shorts/ncVEmnF1d7s"/>
-        <updated>2026-11-22T09:00:14.000Z</updated>
-        <summary type="html"><![CDATA[For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very different competitors are ra...]]></summary>
-        <author>
-            <name>Interesting Engineering</name>
         </author>
     </entry>
     <entry>
@@ -2686,15 +2724,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[[4K] Watch the FIRST Orbital Starship Mission!!!]]></title>
-        <id>https://www.youtube.com/watch?v=LeKY53pwArw</id>
-        <link href="https://www.youtube.com/watch?v=LeKY53pwArw"/>
-        <updated>2026-09-28T16:48:34.000Z</updated>
-        <author>
-            <name>Everyday Astronaut</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[The Plane That's 38% Nose]]></title>
         <id>https://www.youtube.com/watch?v=6B96xetwrqI</id>
         <link href="https://www.youtube.com/watch?v=6B96xetwrqI"/>
@@ -2710,15 +2739,6 @@
         <updated>2026-09-26T14:34:03.000Z</updated>
         <author>
             <name>SmarterEveryDay</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Genius Reason Why SpaceX Deleted A Grid Fin]]></title>
-        <id>https://www.youtube.com/watch?v=suZNTDISXKw</id>
-        <link href="https://www.youtube.com/watch?v=suZNTDISXKw"/>
-        <updated>2026-09-25T16:59:57.000Z</updated>
-        <author>
-            <name>Everyday Astronaut</name>
         </author>
     </entry>
     <entry>
@@ -2738,43 +2758,6 @@
         <updated>2026-09-24T13:00:18.000Z</updated>
         <author>
             <name>Zack Freedman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dual Space of Supporting Hyperplanes]]></title>
-        <id>https://www.youtube.com/watch?v=VrdkzCiLe0s</id>
-        <link href="https://www.youtube.com/watch?v=VrdkzCiLe0s"/>
-        <updated>2026-09-22T12:30:07.000Z</updated>
-        <author>
-            <name>Steve Brunton</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The World’s Biggest “Battery” Is Not a Battery]]></title>
-        <id>https://www.youtube.com/shorts/mQBopx9Cjmc</id>
-        <link href="https://www.youtube.com/shorts/mQBopx9Cjmc"/>
-        <updated>2026-09-21T22:14:23.000Z</updated>
-        <summary type="html"><![CDATA[To reach our global goal of being net zero carbon emissions by 2050, we must solve one problem - energy storage. Thank you to Toyota for lending us the #Mira...]]></summary>
-        <author>
-            <name>Physics Girl</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Where Does the Quantum World End and Ours Begin? | PODCAST: The Joy of Why]]></title>
-        <id>https://www.youtube.com/watch?v=1rqpS2WAb0o</id>
-        <link href="https://www.youtube.com/watch?v=1rqpS2WAb0o"/>
-        <updated>2026-09-21T20:53:27.000Z</updated>
-        <author>
-            <name>Quanta Magazine</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rage-Fixing the Power Washer]]></title>
-        <id>https://www.youtube.com/watch?v=Tuxgh8SrzbQ</id>
-        <link href="https://www.youtube.com/watch?v=Tuxgh8SrzbQ"/>
-        <updated>2026-09-21T16:04:44.000Z</updated>
-        <author>
-            <name>ElectroBOOM</name>
         </author>
     </entry>
 </feed>
