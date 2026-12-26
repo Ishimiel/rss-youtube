@@ -1,6 +1,270 @@
 {
   "sources": [
     {
+      "title": "3Blue1Brown",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw",
+      "siteUrl": "https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw",
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+          "publishedOn": "2026-12-16T22:51:55.000Z",
+          "wordCount": null,
+          "title": "This solution defies* expectations",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+          "author": null,
+          "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+          "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+          "publishedOn": "2026-12-11T14:39:45.000Z",
+          "wordCount": 3085,
+          "title": "16 ants on a circle",
+          "imageUrl": "https://i.ytimg.com/vi/FRxrnyYaNuc/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBa4p3HNJ6KEeO_qvMwU66zAAumkA"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/PjoqI7yKpec",
+          "author": null,
+          "description": "A few musings prompted by staring at my coffee mug while working on a new video.",
+          "link": "https://www.youtube.com/shorts/PjoqI7yKpec",
+          "publishedOn": "2026-12-10T19:22:53.000Z",
+          "wordCount": 3781,
+          "title": "Unfathomable intricacy arising from simple expressions",
+          "imageUrl": "https://i.ytimg.com/vi/PjoqI7yKpec/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLA8DKabPyATYsqwtzNaLarboG4BUg"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/tJM1wvycAXg",
+          "author": null,
+          "description": "Celebrating a 10 year collaboration",
+          "link": "https://www.youtube.com/shorts/tJM1wvycAXg",
+          "publishedOn": "2026-12-08T22:26:15.000Z",
+          "wordCount": 4094,
+          "title": "The music of 3blue1brown",
+          "imageUrl": "https://i.ytimg.com/vi/tJM1wvycAXg/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAukbrjNAhKv0ApqrSkKGYJ9uj_sg"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+          "author": null,
+          "description": "Artwork by Claire Vermillion, animations by Aaron GosteinPart of a series of monthly puzzlers: https://momath.org/mindbenders/",
+          "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+          "publishedOn": "2026-11-30T21:30:49.000Z",
+          "wordCount": 3075,
+          "title": "The three fruits puzzle",
+          "imageUrl": "https://i.ytimg.com/vi/jDa0PE8k-5o/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDUS8jHeSBj02Um0DA46jHkqyvp9A"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+          "publishedOn": "2026-11-22T02:02:12.000Z",
+          "wordCount": null,
+          "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+          "publishedOn": "2026-11-17T16:43:16.000Z",
+          "wordCount": null,
+          "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/0IZcjWtWmDA",
+          "author": null,
+          "description": "Full video: https://youtu.be/qbsb9DpdZ6s",
+          "link": "https://www.youtube.com/shorts/0IZcjWtWmDA",
+          "publishedOn": "2026-11-17T16:43:03.000Z",
+          "wordCount": 3103,
+          "title": "Encoding the encyclopedia on a rod",
+          "imageUrl": "https://i.ytimg.com/vi/0IZcjWtWmDA/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD_0EdCC4DsEUlwrtOeYGBGE6pxjQ"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/V_uq3v6xK-4",
+          "author": null,
+          "description": "Part of a series of monthly puzzlesEarly view of some other solutions:https://members.3blue1brown.com/posts/solution-to-10-158885046https://members.3blue1bro...",
+          "link": "https://www.youtube.com/shorts/V_uq3v6xK-4",
+          "publishedOn": "2026-10-25T14:30:46.000Z",
+          "wordCount": 3064,
+          "title": "The Sphere Intersection Puzzle",
+          "imageUrl": "https://i.ytimg.com/vi/V_uq3v6xK-4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLC5d6xtHjUQx5LYHGp5FYADbZq6Zw"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=LKrwhjOI8Nc",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=LKrwhjOI8Nc",
+          "publishedOn": "2026-10-16T16:15:20.000Z",
+          "wordCount": null,
+          "title": "There's never been a better time to go into math",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "Kurzgesagt – In a Nutshell",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsXVk37bltHxD1rDPwtNM8Q",
+      "siteUrl": "https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q",
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+          "publishedOn": "2026-12-15T15:00:07.000Z",
+          "wordCount": null,
+          "title": "The Most Terrifying Virus on Earth",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+          "author": null,
+          "description": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?#kurzgesagt #inanutshell #kurzgesagt_inanutshell ...",
+          "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+          "publishedOn": "2026-12-07T15:00:03.000Z",
+          "wordCount": 3623,
+          "title": "Could You Have Two Hearts?",
+          "imageUrl": "https://i.ytimg.com/vi/_ak28Nr7JAU/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLAOXcUew5-TxAt9w4PHxUK9saTpMg"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/Lz9FwIaCNIE",
+          "author": null,
+          "description": "There is a whole secret world beneath your feet! It's full of bacteria and funghi which work together to make the soil a friendly place for the growing plant...",
+          "link": "https://www.youtube.com/shorts/Lz9FwIaCNIE",
+          "publishedOn": "2026-12-05T15:00:14.000Z",
+          "wordCount": 3618,
+          "title": "There Is a Secret World Beneath Your Feet!",
+          "imageUrl": "https://i.ytimg.com/vi/Lz9FwIaCNIE/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLD-91MTyzVeQlYPcjgRZQDO9Ly7WA"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+          "publishedOn": "2026-12-03T15:00:01.000Z",
+          "wordCount": null,
+          "title": "This AI Company Has No Shame",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+          "publishedOn": "2026-12-01T15:11:25.000Z",
+          "wordCount": null,
+          "title": "Something Is Very Wrong Inside Neptune",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/3X0UcSRQOY4",
+          "author": null,
+          "description": "Your home is full of various food items, but some of them are genuine heroes, saving thousands of lives. What is food fortification, how does it help us figh...",
+          "link": "https://www.youtube.com/shorts/3X0UcSRQOY4",
+          "publishedOn": "2026-11-26T15:00:16.000Z",
+          "wordCount": 3503,
+          "title": "Something in Your Kitchen Could Save Millions of Lives!",
+          "imageUrl": "https://i.ytimg.com/vi/3X0UcSRQOY4/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLB_wH_ONZ1t7qEM-w6U7qkSVuJvOg"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/hCkyIuXEGGk",
+          "author": null,
+          "description": "What would happen if the Earth suddenly started spinning twice as fast? As it turns out, quite a lot!#kurzgesagt#inanutshell #kurzgesagt_inanutshell #learnwi...",
+          "link": "https://www.youtube.com/shorts/hCkyIuXEGGk",
+          "publishedOn": "2026-11-24T16:00:24.000Z",
+          "wordCount": 3423,
+          "title": "What Happens If We Spin the Earth Twice as Fast?",
+          "imageUrl": "https://i.ytimg.com/vi/hCkyIuXEGGk/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLBMe5NagrNNPcO_tBrXzWj80Y65Qw"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/39Hc0MZtE4w",
+          "author": null,
+          "description": "One in three people can’t afford a healthy meal. Even if you eat enough calories, not getting enough micronutrients can be deadly, so fortifying foods can he...",
+          "link": "https://www.youtube.com/shorts/39Hc0MZtE4w",
+          "publishedOn": "2026-11-19T15:00:34.000Z",
+          "wordCount": 3704,
+          "title": "How Many People Can You Feed with a Dollar?",
+          "imageUrl": "https://i.ytimg.com/vi/39Hc0MZtE4w/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLABg7KYLYWN4FGovbjsf4NEDdbK7Q"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/NKeZ_HRk_O8",
+          "author": null,
+          "description": "Opening a fridge lets a cold breeze out, so could you use it to cool down your room?#kurzgesagt#inanutshell #kurzgesagt_inanutshell #learnwithshorts #science...",
+          "link": "https://www.youtube.com/shorts/NKeZ_HRk_O8",
+          "publishedOn": "2026-11-14T15:00:11.000Z",
+          "wordCount": 3532,
+          "title": "Cool Down Your Room... With a FRIDGE?",
+          "imageUrl": "https://i.ytimg.com/vi/NKeZ_HRk_O8/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLBXP8tyFxjzQOJMBzRYh0O8tU5Fwg"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/Y1vEGsnNYek",
+          "author": null,
+          "description": "Can you eat enough and still starve? Even if you consume enough daily calories, without key micronutrients your health could still be at risk. One proven sol...",
+          "link": "https://www.youtube.com/shorts/Y1vEGsnNYek",
+          "publishedOn": "2026-11-12T16:00:37.000Z",
+          "wordCount": 3866,
+          "title": "What Is Food Fortification?",
+          "imageUrl": "https://i.ytimg.com/vi/Y1vEGsnNYek/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLBF-f5RekGaEos3GQ84-CzlKBSqRw"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
+          "publishedOn": "2026-11-10T15:00:01.000Z",
+          "wordCount": null,
+          "title": "Dying Is Complicated",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/KBfIo9sZbC4",
+          "author": null,
+          "description": "Ketamine is often used in medicine as one of medicine's safest painkillers, but without safeguards, it can be very dangerous. So, what exactly is ketamine, a...",
+          "link": "https://www.youtube.com/shorts/KBfIo9sZbC4",
+          "publishedOn": "2026-10-29T15:30:29.000Z",
+          "wordCount": 4008,
+          "title": "How Does Ketamine Work?",
+          "imageUrl": "https://i.ytimg.com/vi/KBfIo9sZbC4/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLC6nXe0rng4cf0yKNhn8-h22zQ55w"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=5_Fayfx2NUM",
+          "publishedOn": "2026-10-27T15:00:01.000Z",
+          "wordCount": null,
+          "title": "How I Survived Late-Stage Cancer (A Fun Story)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/35No369rmq0",
+          "author": null,
+          "description": "The sunlight and the heat coming from Sun are essential for nearly all of life on Earth. So, what would happen if we cool down our star by 30%?#kurzgesagt#in...",
+          "link": "https://www.youtube.com/shorts/35No369rmq0",
+          "publishedOn": "2026-10-24T14:00:15.000Z",
+          "wordCount": 3591,
+          "title": "What If We Cool Down the Sun?",
+          "imageUrl": "https://i.ytimg.com/vi/35No369rmq0/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLAGUf_8ZJvhQeI4MjL1nEVa8aeL9Q"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=PXbVn-f_wuM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=PXbVn-f_wuM",
+          "publishedOn": "2026-10-20T14:00:11.000Z",
+          "wordCount": null,
+          "title": "You Will Only Like Half of This Video",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "title": "World Science Festival",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCShHFwKyhcDo3g7hr4f1R8A",
       "siteUrl": "https://www.youtube.com/channel/UCShHFwKyhcDo3g7hr4f1R8A",
@@ -11,7 +275,7 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/Ks19ozJKSws",
           "publishedOn": "2026-12-24T20:00:07.000Z",
-          "wordCount": 3628,
+          "wordCount": 3462,
           "title": "What would you use AI for?",
           "imageUrl": "https://i.ytimg.com/vi/Ks19ozJKSws/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLApWRHrDXjQcrcQB9QqBOm17S9Tkg"
         },
@@ -31,7 +295,7 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/hGUV3qRO0DM",
           "publishedOn": "2026-12-17T20:00:23.000Z",
-          "wordCount": 5934,
+          "wordCount": 3521,
           "title": "Does a proof count if no human can understand it?",
           "imageUrl": "https://i.ytimg.com/vi/hGUV3qRO0DM/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLC_dXeCnA8MeL2uXh82Gm9PbM8K2A"
         },
@@ -61,7 +325,7 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/RrtPDbDOphM",
           "publishedOn": "2026-12-07T20:00:18.000Z",
-          "wordCount": 3651,
+          "wordCount": 3667,
           "title": "Why would anyone spend 2,000 years on one question?",
           "imageUrl": "https://i.ytimg.com/vi/RrtPDbDOphM/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCU6U2kfCUmd7gsSLo-BgLcXmqf5w"
         },
@@ -71,7 +335,7 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/2HztZ4LwwlQ",
           "publishedOn": "2026-12-05T20:00:09.000Z",
-          "wordCount": 3558,
+          "wordCount": 3269,
           "title": "If AI solves the problem, will we understand the math?",
           "imageUrl": "https://i.ytimg.com/vi/2HztZ4LwwlQ/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLA_mEL5hRgekPdJ9tRSQKNra3Ef3Q"
         },
@@ -81,7 +345,7 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/3Uxc0atMT1g",
           "publishedOn": "2026-12-03T20:00:06.000Z",
-          "wordCount": 3479,
+          "wordCount": 3375,
           "title": "Will communicating math matter more than proving it?",
           "imageUrl": "https://i.ytimg.com/vi/3Uxc0atMT1g/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCFLfBLRfEwsHTc00ey7zoq3CLfYQ"
         },
@@ -91,9 +355,9 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/xiw2X6fKgXs",
           "publishedOn": "2026-12-01T20:00:04.000Z",
-          "wordCount": 3281,
+          "wordCount": 3216,
           "title": "Is AI exciting or terrifying for mathematicians?",
-          "imageUrl": "https://i.ytimg.com/vi/xiw2X6fKgXs/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAIa4pu9vtSX4eevyTSXQzp6z8TXQ"
+          "imageUrl": "https://i.ytimg.com/vi/xiw2X6fKgXs/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLCQ_WMFnlzHvUxPAS9acJtVsS4Ovg"
         },
         {
           "id": "https://www.youtube.com/watch?v=VHsi0G2g4GY",
@@ -121,9 +385,9 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/TrZkgVLTWWQ",
           "publishedOn": "2026-11-18T20:00:17.000Z",
-          "wordCount": 3399,
+          "wordCount": 3826,
           "title": "If AI can do our intellectual work, what are humans for?",
-          "imageUrl": "https://i.ytimg.com/vi/TrZkgVLTWWQ/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAXRQ2_hdr6dxgSuRw8OxHSmrELDA"
+          "imageUrl": "https://i.ytimg.com/vi/TrZkgVLTWWQ/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLBTGCCgE6WGZ0ZgmUWnoAXwQz3uZw"
         },
         {
           "id": "https://www.youtube.com/watch?v=ljFZfYZLHj8",
@@ -141,7 +405,7 @@
           "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
           "link": "https://www.youtube.com/shorts/RFYaglq7MVw",
           "publishedOn": "2026-11-13T20:00:28.000Z",
-          "wordCount": 3646,
+          "wordCount": 3392,
           "title": "Is this the golden age of mathematics?",
           "imageUrl": "https://i.ytimg.com/vi/RFYaglq7MVw/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCwXQ1SSRQyjx_KcT9CYBbDignT6A"
         },
@@ -158,473 +422,213 @@
       ]
     },
     {
-      "title": "Numberphile",
-      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoxcjq-8xIDTYp3uz647V5A",
-      "siteUrl": "https://www.youtube.com/channel/UCoxcjq-8xIDTYp3uz647V5A",
+      "title": "Domain of Science",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxqAWLTk1CmBvZFPzeZMd9A",
+      "siteUrl": "https://www.youtube.com/channel/UCxqAWLTk1CmBvZFPzeZMd9A",
       "articles": [
         {
-          "id": "https://www.youtube.com/watch?v=71h5lav3Gss",
+          "id": "https://www.youtube.com/shorts/ilvIG_Bb0Nk",
+          "author": null,
+          "description": "Me and ‪@SimonClark‬​ are doing a Warhammer stream on Twitch on Wednesday at 11am in aid of the ‪@yogscast‬​ Jingle jam raising money for ‪@WWF‬​ this'll be ...",
+          "link": "https://www.youtube.com/shorts/ilvIG_Bb0Nk",
+          "publishedOn": "2026-12-08T08:11:38.000Z",
+          "wordCount": 3561,
+          "title": "Abominable Geneskier #warhammer40k #genestealercults",
+          "imageUrl": "https://i.ytimg.com/vi/ilvIG_Bb0Nk/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCpFdbCvVzBD5xxVs0f433N5wc_FA"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=I0rkpF49Deo",
           "author": null,
           "description": "",
-          "link": "https://www.youtube.com/watch?v=71h5lav3Gss",
-          "publishedOn": "2026-12-21T12:07:35.000Z",
+          "link": "https://www.youtube.com/watch?v=I0rkpF49Deo",
+          "publishedOn": "2026-11-20T13:00:14.000Z",
           "wordCount": null,
-          "title": "Spots & Stripes - Numberphile",
+          "title": "The Map of Ancient Philosophy",
           "imageUrl": null
         },
         {
-          "id": "https://www.youtube.com/shorts/UMQ9dMYlIIQ",
+          "id": "https://www.youtube.com/shorts/x6bmBlZKFw4",
           "author": null,
-          "description": "Professor Ed Copeland from the University of Nottingham. More links & stuff in full description below ↓↓↓More Rankings: https://www.youtube.com/playlist?list...",
-          "link": "https://www.youtube.com/shorts/UMQ9dMYlIIQ",
-          "publishedOn": "2026-12-19T14:58:09.000Z",
-          "wordCount": 3554,
-          "title": "Blind Ranking Numbers (Ed Copeland)",
-          "imageUrl": "https://i.ytimg.com/vi/UMQ9dMYlIIQ/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDUy3tNAceZ5gQRE8L8qD1tEEjN3w"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Q-vcYjBlAR0",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Q-vcYjBlAR0",
-          "publishedOn": "2026-12-09T17:52:38.000Z",
-          "wordCount": null,
-          "title": "Should Levent Alpöge win the Fields Medal? - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=OURyWqHb5M4",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
-          "publishedOn": "2026-12-08T13:36:28.000Z",
-          "wordCount": null,
-          "title": "A Viewer Saved My Life - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/mOwEPoZfSpA",
-          "author": null,
-          "description": "Author and maths campaigner Simon Singh takes the challenge. More links & stuff in full description below ↓↓↓More Rankings: https://www.youtube.com/playlist?...",
-          "link": "https://www.youtube.com/shorts/mOwEPoZfSpA",
-          "publishedOn": "2026-12-07T09:57:03.000Z",
-          "wordCount": 3745,
-          "title": "Blind Ranking Numbers (Simon Singh) - Numberphile",
-          "imageUrl": "https://i.ytimg.com/vi/mOwEPoZfSpA/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLDBhQwkAG7Mr7dQGVDEamGjQd782Q"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Iv293b0fy_o",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Iv293b0fy_o",
-          "publishedOn": "2026-12-05T15:32:59.000Z",
-          "wordCount": null,
-          "title": "Gaps Between Gaps - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/A2AIKTxvdU4",
-          "author": null,
-          "description": "Fields Medallist James Maynard takes the toughest test of all (!?) - More links & stuff in full description below ↓↓↓More Blink Ranking: https://www.youtube....",
-          "link": "https://www.youtube.com/shorts/A2AIKTxvdU4",
-          "publishedOn": "2026-12-02T17:42:52.000Z",
-          "wordCount": 3709,
-          "title": "Blind Ranking Numbers (James Maynard) - Numberphile",
-          "imageUrl": "https://i.ytimg.com/vi/A2AIKTxvdU4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAoY4eN9e_ZJR5sLYWb4xdsjH4GQA"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=pPIfPh8VCcI",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=pPIfPh8VCcI",
-          "publishedOn": "2026-11-30T15:18:19.000Z",
-          "wordCount": null,
-          "title": "What next for the Millennium Prizes? - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/oslcU6TyxxU",
-          "author": null,
-          "description": "NFL footballer turned mathematician John Urschel ranks some numbers. More links & stuff in full description below ↓↓↓Full Blind Ranking Playlist - https://ww...",
-          "link": "https://www.youtube.com/shorts/oslcU6TyxxU",
-          "publishedOn": "2026-11-29T17:40:05.000Z",
-          "wordCount": 3515,
-          "title": "Blind Ranking Numbers (John Urschel)",
-          "imageUrl": "https://i.ytimg.com/vi/oslcU6TyxxU/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBFdnwIlpqaM7qY61EbwpVVi4HLYQ"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
-          "publishedOn": "2026-11-27T22:56:59.000Z",
-          "wordCount": null,
-          "title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=ViT2FOEr6EI",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=ViT2FOEr6EI",
-          "publishedOn": "2026-11-25T17:40:01.000Z",
-          "wordCount": null,
-          "title": "This Object Defies Common Sense - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
-          "publishedOn": "2026-11-23T17:06:53.000Z",
-          "wordCount": null,
-          "title": "How did they crack the Riemann Hypothesis? - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=sMZMpsHeFKc",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=sMZMpsHeFKc",
-          "publishedOn": "2026-11-20T19:04:28.000Z",
-          "wordCount": null,
-          "title": "The Riemann Hypothesis Falls (reaction) - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=ZCu5KGpCl68",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=ZCu5KGpCl68",
-          "publishedOn": "2026-11-20T15:44:07.000Z",
-          "wordCount": null,
-          "title": "The Yang-Mills Problem (news) - Numberphile",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/k9Tf0Hq8Viw",
-          "author": null,
-          "description": "Sophie Maclean takes the challenge. More links & stuff in full description below ↓↓↓Full Blind Ranking Playlist - https://www.youtube.com/playlist?list=PLamf...",
-          "link": "https://www.youtube.com/shorts/k9Tf0Hq8Viw",
-          "publishedOn": "2026-11-18T16:57:44.000Z",
-          "wordCount": 3671,
-          "title": "Blind Ranking Numbers (Sophie Maclean)",
-          "imageUrl": "https://i.ytimg.com/vi/k9Tf0Hq8Viw/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBF73-Cr27UGSGdbklzl2fY2B9dLQ"
+          "description": "#philosophy",
+          "link": "https://www.youtube.com/shorts/x6bmBlZKFw4",
+          "publishedOn": "2026-11-12T21:59:44.000Z",
+          "wordCount": 3010,
+          "title": "Working on something new...",
+          "imageUrl": "https://i.ytimg.com/vi/x6bmBlZKFw4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLABu5Vmg3M4jO_N3t7iKj4dTYB0Mg"
         }
       ]
     },
     {
-      "title": "Veritasium",
-      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA",
-      "siteUrl": "https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA",
+      "title": "NileRed",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFhXFikryT4aFcLkLw2LBLA",
+      "siteUrl": "https://www.youtube.com/channel/UCFhXFikryT4aFcLkLw2LBLA",
       "articles": [
         {
-          "id": "https://www.youtube.com/shorts/QazQbr7aFWo",
+          "id": "https://www.youtube.com/shorts/TVpMka43TFk",
           "author": null,
-          "description": "Why is a publically available operating system controlling some of the most important machines on the planet?",
-          "link": "https://www.youtube.com/shorts/QazQbr7aFWo",
-          "publishedOn": "2026-12-15T14:00:07.000Z",
-          "wordCount": 3627,
-          "title": "Why does everything important run on Linux?",
-          "imageUrl": "https://i.ytimg.com/vi/QazQbr7aFWo/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBy_4kuupHq2YczLc23GUaRb1Gx4A"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/2i-S2N7cENw",
-          "author": null,
-          "description": "One organism on Earth produces 20% percent of the total oxygen. Do you know what it is?Last year, we launched Elements of Truth on Kickstarter. We’re now in ...",
-          "link": "https://www.youtube.com/shorts/2i-S2N7cENw",
-          "publishedOn": "2026-12-09T14:38:37.000Z",
-          "wordCount": 4152,
-          "title": "What produces most of the oxygen on Earth?",
-          "imageUrl": "https://i.ytimg.com/vi/2i-S2N7cENw/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBhAVLQLiLHjdRkVM3LIMT0rARG2w"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=A_5xGnBny0k",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=A_5xGnBny0k",
-          "publishedOn": "2026-12-07T16:43:48.000Z",
-          "wordCount": null,
-          "title": "Stealth is so much weirder than I thought...",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/Cg6ROOBmBOk",
-          "author": null,
-          "description": "This gemstone looks safe…but it hides one of the most dangerous minerals on Earth.Tiger's eye gemstones are famous for their shimmer, but that is actually ca...",
-          "link": "https://www.youtube.com/shorts/Cg6ROOBmBOk",
-          "publishedOn": "2026-12-04T16:12:15.000Z",
-          "wordCount": 3237,
-          "title": "This gemstone contains one of Earth's most dangerous minerals",
-          "imageUrl": "https://i.ytimg.com/vi/Cg6ROOBmBOk/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLC3r1xubijglUPDQil4I8ylzW0djw"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/EAuscabJPAk",
-          "author": null,
-          "description": "It's not because there's no gravity....",
-          "link": "https://www.youtube.com/shorts/EAuscabJPAk",
-          "publishedOn": "2026-12-01T14:00:19.000Z",
-          "wordCount": 3379,
-          "title": "Why do astronauts on the International Space Station float?",
-          "imageUrl": "https://i.ytimg.com/vi/EAuscabJPAk/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAnQnT0SFvUILc_Pj48nXQIBNaVsA"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/t81DrYDi3As",
-          "author": null,
-          "description": "Sponsored by 80,000 Hours, a nonprofit offering free, research-backed advice on finding a career that helps solve some of the world’s biggest problems. Explo...",
-          "link": "https://www.youtube.com/shorts/t81DrYDi3As",
-          "publishedOn": "2026-11-26T15:20:14.000Z",
-          "wordCount": 3657,
-          "title": "Can a roll of tape really make X-rays?",
-          "imageUrl": "https://i.ytimg.com/vi/t81DrYDi3As/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDy5MlPLicCu4GP7uXo_sHNAflcHg"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
-          "publishedOn": "2026-11-25T14:00:52.000Z",
-          "wordCount": null,
-          "title": "Are Rogue Waves Real?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/HZjRoKgDnow",
-          "author": null,
-          "description": "These questions are from our upcoming table top game Elements of Truth.Order yours today here - https://ve42.co/elementsoftruth_ytsqsIf you want to try a dig...",
-          "link": "https://www.youtube.com/shorts/HZjRoKgDnow",
-          "publishedOn": "2026-11-20T14:34:58.000Z",
-          "wordCount": 3909,
-          "title": "Does adding helium reduce a balloon’s mass?",
-          "imageUrl": "https://i.ytimg.com/vi/HZjRoKgDnow/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBQ8ODlXpJHmeN8Lc4y54dOQaynJA"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
-          "publishedOn": "2026-11-18T20:29:44.000Z",
-          "wordCount": null,
-          "title": "Randomness is a lie. Let me explain",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/LDloLvb3yno",
-          "author": null,
-          "description": "This isn't a thread, it's a stream of molten tin.Without this tiny stream, the trillion dollar tech industry would grind to a halt.Animated shots of machine ...",
-          "link": "https://www.youtube.com/shorts/LDloLvb3yno",
-          "publishedOn": "2026-11-17T14:14:54.000Z",
-          "wordCount": 3287,
-          "title": "This is not a thread...",
-          "imageUrl": "https://i.ytimg.com/vi/LDloLvb3yno/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBmNpAvAEzLjyI1VcvvGO1m5BfoBQ"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/V8rT6UI3Crg",
-          "author": null,
-          "description": "The earliest gunpowder recipe contains just 3 natural ingredients...The following demonstration was performed by professionals in a safe and controlled envir...",
-          "link": "https://www.youtube.com/shorts/V8rT6UI3Crg",
-          "publishedOn": "2026-11-13T14:00:08.000Z",
-          "wordCount": 3085,
-          "title": "Making Gunpowder From Scratch",
-          "imageUrl": "https://i.ytimg.com/vi/V8rT6UI3Crg/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAdmMWXAdGPv48Rxezp-BpIjkdI0Q"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/2QSkkhbl3v4",
-          "author": null,
-          "description": "What does it mean to get a positive result on a medical test? Chances are you might not actually have the disease...",
-          "link": "https://www.youtube.com/shorts/2QSkkhbl3v4",
-          "publishedOn": "2026-11-11T14:00:12.000Z",
-          "wordCount": 3245,
-          "title": "Why you can't trust a test that's 99% accurate",
-          "imageUrl": "https://i.ytimg.com/vi/2QSkkhbl3v4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCV3LWlad0R5LCNRCKUOv-xooeylQ"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/rL0qEmTRI-I",
-          "author": null,
-          "description": "The desert ground is blistering hot in the day but just a few hours after nightfall, it's freezing.Why does this happen?",
-          "link": "https://www.youtube.com/shorts/rL0qEmTRI-I",
-          "publishedOn": "2026-11-06T14:00:17.000Z",
-          "wordCount": 3337,
-          "title": "Why do deserts get cold at night?",
-          "imageUrl": "https://i.ytimg.com/vi/rL0qEmTRI-I/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLAZRHkvIHXdgBWXst7RTI9O8Ak9Jg"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=KfODG5REyss",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=KfODG5REyss",
-          "publishedOn": "2026-11-04T15:52:59.000Z",
-          "wordCount": null,
-          "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/xlNKNnXdtN4",
-          "author": null,
-          "description": "What are these electric blue ponds in the middle of the Utah desert? And why do they keep changing color?",
-          "link": "https://www.youtube.com/shorts/xlNKNnXdtN4",
-          "publishedOn": "2026-11-02T14:00:05.000Z",
-          "wordCount": 3459,
-          "title": "These ponds help support half the people on Earth",
-          "imageUrl": "https://i.ytimg.com/vi/xlNKNnXdtN4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAhbuT-PbZt-QtXlKy47TOpQX5eCA"
+          "description": "This is one of the machines that I need to make neodymium magnets, and it's actually kind of scary.This is because it can use a ridiculous amount of power to...",
+          "link": "https://www.youtube.com/shorts/TVpMka43TFk",
+          "publishedOn": "2026-10-16T22:02:57.000Z",
+          "wordCount": 3314,
+          "title": "This magnet machine is scary",
+          "imageUrl": "https://i.ytimg.com/vi/TVpMka43TFk/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCn5hFeFBb9ameJ6HEyroGW01H8Jw"
         }
       ]
     },
     {
-      "title": "Business Insider",
-      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcyq283he07B7_KUX07mmtA",
-      "siteUrl": "https://www.youtube.com/channel/UCcyq283he07B7_KUX07mmtA",
+      "title": "Vsauce",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6nSFpj9HTCZ5t-N3Rm3-HA",
+      "siteUrl": "https://www.youtube.com/channel/UC6nSFpj9HTCZ5t-N3Rm3-HA",
       "articles": [
         {
-          "id": "https://www.youtube.com/shorts/jTJZg-NANLY",
+          "id": "https://www.youtube.com/shorts/SJNw4693JfE",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/jTJZg-NANLY",
-          "publishedOn": "2026-12-24T18:58:25.000Z",
-          "wordCount": 3840,
-          "title": "Here are five finance #movies worth watching. Does your favorite make the list? #finance #films",
-          "imageUrl": "https://i.ytimg.com/vi/jTJZg-NANLY/sardefault.jpg?sqp=-oaymwEkCJQDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAH0KwEOl6wWp1-DxL-uBS-UqYDTA"
+          "description": "https://www.curiositybox.com/",
+          "link": "https://www.youtube.com/shorts/SJNw4693JfE",
+          "publishedOn": "2026-12-05T22:48:26.000Z",
+          "wordCount": 3355,
+          "title": "How To “Accidentally” Sabotage The Government",
+          "imageUrl": "https://i.ytimg.com/vi/SJNw4693JfE/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBEsPGMDX5AGZeSyqRsAENbTqgI4w"
         },
         {
-          "id": "https://www.youtube.com/shorts/BWX3jQAiW7A",
+          "id": "https://www.youtube.com/shorts/ZIjs4mzALR8",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/BWX3jQAiW7A",
-          "publishedOn": "2026-12-24T16:57:44.000Z",
-          "wordCount": 4453,
-          "title": "Bevin Bells makes more than 500,000 #bells a year. How are they made? #manufacturing #holidays",
-          "imageUrl": "https://i.ytimg.com/vi/BWX3jQAiW7A/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBzshSuwhX11eXn7BquR5qHVAKuBg"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/ZIjs4mzALR8",
+          "publishedOn": "2026-12-02T02:58:21.000Z",
+          "wordCount": 3373,
+          "title": "The Weirdest And Greatest NFL Cards Ever Made",
+          "imageUrl": "https://i.ytimg.com/vi/ZIjs4mzALR8/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLB2Ue3VqcEn0SP_L2NPfrt07KU8eg"
         },
         {
-          "id": "https://www.youtube.com/shorts/ZWUD-IhqrzQ",
+          "id": "https://www.youtube.com/shorts/3ibo0pnwpr8",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/ZWUD-IhqrzQ",
-          "publishedOn": "2026-12-23T21:28:24.000Z",
-          "wordCount": 3396,
-          "title": "Millions hear #SalvationArmy #bells every #holiday season. But what goes into making them?",
-          "imageUrl": "https://i.ytimg.com/vi/ZWUD-IhqrzQ/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLC6GEWXpjyN5BROQUo6A1xLigRNdA"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/3ibo0pnwpr8",
+          "publishedOn": "2026-11-27T19:23:58.000Z",
+          "wordCount": 3363,
+          "title": "I Can Only See It When I Look AWAY",
+          "imageUrl": "https://i.ytimg.com/vi/3ibo0pnwpr8/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCUjgwOOQlv63KiOrgA1K1gJU37TQ"
         },
         {
-          "id": "https://www.youtube.com/shorts/P1lNJOV-trU",
+          "id": "https://www.youtube.com/shorts/53zGUdor9rU",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/P1lNJOV-trU",
-          "publishedOn": "2026-12-23T21:07:14.000Z",
-          "wordCount": 3704,
-          "title": "Why is the #BayArea #housing market so #expensive? #AIinsider #realestate #sanfrancisco #AI #tech",
-          "imageUrl": "https://i.ytimg.com/vi/P1lNJOV-trU/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCvt0rpsQC9LoNG59CTA74Yur5ETQ"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/53zGUdor9rU",
+          "publishedOn": "2026-11-24T00:39:00.000Z",
+          "wordCount": 3345,
+          "title": "Ohio Is A Piano",
+          "imageUrl": "https://i.ytimg.com/vi/53zGUdor9rU/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDQ09ax3JsJ_7KdDNAdLd_Nc3C80A"
         },
         {
-          "id": "https://www.youtube.com/shorts/T9yviFVd_QQ",
+          "id": "https://www.youtube.com/shorts/e2f8Pe0vIXM",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/T9yviFVd_QQ",
-          "publishedOn": "2026-12-23T16:58:48.000Z",
-          "wordCount": 3446,
-          "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
-          "imageUrl": "https://i.ytimg.com/vi/T9yviFVd_QQ/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCqqUNCGQrWH1X1ULG-CraA0PsbiA"
+          "description": "https://www.curiositybox.com/",
+          "link": "https://www.youtube.com/shorts/e2f8Pe0vIXM",
+          "publishedOn": "2026-11-21T00:30:52.000Z",
+          "wordCount": 4364,
+          "title": "Trophies From The Hunt For Knowledge",
+          "imageUrl": "https://i.ytimg.com/vi/e2f8Pe0vIXM/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAUehFXoEeVX1vpDAUaduiUcYa-Aw"
         },
         {
-          "id": "https://www.youtube.com/shorts/bixbkj528Hw",
+          "id": "https://www.youtube.com/shorts/AXuU7FUZhYc",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/bixbkj528Hw",
-          "publishedOn": "2026-12-22T21:59:21.000Z",
-          "wordCount": 3543,
-          "title": "How this family turned a #Christmas #tree farm into a destination that draws more than 20K visitors",
-          "imageUrl": "https://i.ytimg.com/vi/bixbkj528Hw/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDZRmHJ9kc3NNb2WoZ444WG0jcFKw"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/AXuU7FUZhYc",
+          "publishedOn": "2026-11-12T22:54:43.000Z",
+          "wordCount": 3262,
+          "title": "The Most Incredible Footnote Ever?",
+          "imageUrl": "https://i.ytimg.com/vi/AXuU7FUZhYc/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCHx76R9npRCnw3WCRp1XAnOAfx1g"
         },
         {
-          "id": "https://www.youtube.com/watch?v=qVH20w4-Vyc",
+          "id": "https://www.youtube.com/shorts/sQjWFvpTg7Y",
           "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=qVH20w4-Vyc",
-          "publishedOn": "2026-12-22T16:21:15.000Z",
-          "wordCount": null,
-          "title": "Tacos, Microchips, Drones: The 12 Best Business Insider Videos Of 2026",
-          "imageUrl": null
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/sQjWFvpTg7Y",
+          "publishedOn": "2026-11-09T22:49:06.000Z",
+          "wordCount": 3355,
+          "title": "What I Found In My Safe",
+          "imageUrl": "https://i.ytimg.com/vi/sQjWFvpTg7Y/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDl_Ynnr1_vdQZCd8CzNX_oZ0KeMQ"
         },
         {
-          "id": "https://www.youtube.com/shorts/7YHKsmOJ9E4",
+          "id": "https://www.youtube.com/shorts/sU3DYEJ1br0",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/7YHKsmOJ9E4",
-          "publishedOn": "2026-12-21T22:57:35.000Z",
-          "wordCount": 3708,
-          "title": "What does a typical day look like for the #CEO of David's Bridal? #leadership #dayinlife #powerhours",
-          "imageUrl": "https://i.ytimg.com/vi/7YHKsmOJ9E4/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLCbYBKX7POOfXvsoaTyND-jqCBgaw"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/sU3DYEJ1br0",
+          "publishedOn": "2026-11-03T21:43:19.000Z",
+          "wordCount": 3246,
+          "title": "Ghost Tape Number 10",
+          "imageUrl": "https://i.ytimg.com/vi/sU3DYEJ1br0/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAxQTpCIXkSzBcx_rH-rsWI0NxvxQ"
         },
         {
-          "id": "https://www.youtube.com/shorts/ykoTdoFVT9Q",
+          "id": "https://www.youtube.com/shorts/YYu76d3leR8",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/ykoTdoFVT9Q",
-          "publishedOn": "2026-12-21T22:00:34.000Z",
-          "wordCount": 3453,
-          "title": "#WarrenBuffett on how to be known as someone who delivers results at work. #careeradvice",
-          "imageUrl": "https://i.ytimg.com/vi/ykoTdoFVT9Q/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDdAAT3iEhIhqKtqWnexDzR7S01zg"
+          "description": "happy halloween nerds",
+          "link": "https://www.youtube.com/shorts/YYu76d3leR8",
+          "publishedOn": "2026-10-30T22:52:07.000Z",
+          "wordCount": 3066,
+          "title": "Thunder Tubes",
+          "imageUrl": "https://i.ytimg.com/vi/YYu76d3leR8/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLABNpKGG7nYdVx8tt5Avh9HaXnKLQ"
         },
         {
-          "id": "https://www.youtube.com/shorts/awQu_9WtfdQ",
+          "id": "https://www.youtube.com/shorts/gNVj-FIxoe4",
           "author": null,
-          "description": "Sponsored by Navy Federal Credit Union Before becoming president and CEO of Navy Federal, Dietrich Kuhlmann spent over 35 years serving in the US Navy. Today...",
-          "link": "https://www.youtube.com/shorts/awQu_9WtfdQ",
-          "publishedOn": "2026-12-21T20:49:51.000Z",
-          "wordCount": 3486,
-          "title": "What The Military Taught Navy Federal's CEO About Building Trust",
-          "imageUrl": "https://i.ytimg.com/vi/awQu_9WtfdQ/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDtRk2uSnCK9EhpLOshkCroWObRXA"
+          "description": "https://www.curiositybox.com/images:NASA solar imagery: https://svs.gsfc.nasa.gov/13641/solar kitchen: https://commons.wikimedia.org/wiki/File:Solar_kitchen_...",
+          "link": "https://www.youtube.com/shorts/gNVj-FIxoe4",
+          "publishedOn": "2026-10-27T23:49:28.000Z",
+          "wordCount": 3251,
+          "title": "We Used To Think The Sun Was Cold",
+          "imageUrl": "https://i.ytimg.com/vi/gNVj-FIxoe4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCp6SnQXybfvO0lRyHh9M7Ltk09gA"
         },
         {
-          "id": "https://www.youtube.com/shorts/t_nxyOBFxaw",
+          "id": "https://www.youtube.com/shorts/1k1w1Q8vr5g",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/t_nxyOBFxaw",
-          "publishedOn": "2026-12-21T17:00:21.000Z",
-          "wordCount": 3439,
-          "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
-          "imageUrl": "https://i.ytimg.com/vi/t_nxyOBFxaw/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBrhIuSERbJV-cyH9IloCop9bs7zA"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/1k1w1Q8vr5g",
+          "publishedOn": "2026-10-22T21:19:50.000Z",
+          "wordCount": 3581,
+          "title": "The Magic Octagon",
+          "imageUrl": "https://i.ytimg.com/vi/1k1w1Q8vr5g/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD1EVGVEQOqWR_F4jZ5IUv08o2xgA"
         },
         {
-          "id": "https://www.youtube.com/watch?v=hbAc_i_KZU8",
+          "id": "https://www.youtube.com/shorts/2McJ8QpzSWo",
           "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=hbAc_i_KZU8",
-          "publishedOn": "2026-12-21T14:00:26.000Z",
-          "wordCount": null,
-          "title": "How I Survive As A Street Poet In New York City | The Pay Check",
-          "imageUrl": null
+          "description": "the audio is played at 28:18 here: https://www.c-span.org/program/senate-committee/texas-cult-standoff-day-2/52898source of artist's recreation of waco: http...",
+          "link": "https://www.youtube.com/shorts/2McJ8QpzSWo",
+          "publishedOn": "2026-10-19T23:51:08.000Z",
+          "wordCount": 3341,
+          "title": "The Disturbing Sound The FBI Used At Waco",
+          "imageUrl": "https://i.ytimg.com/vi/2McJ8QpzSWo/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCxLa481Auc4RyB0MllvUNiI_z8Nw"
         },
         {
-          "id": "https://www.youtube.com/shorts/bx56omPA86k",
+          "id": "https://www.youtube.com/shorts/YIrFd4uVwd4",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/bx56omPA86k",
-          "publishedOn": "2026-12-20T15:00:14.000Z",
-          "wordCount": 3975,
-          "title": "How do you make an #IMAX #camera quiet enough to record dialogue? #keighley #blimp #christophernolan",
-          "imageUrl": "https://i.ytimg.com/vi/bx56omPA86k/sardefault.jpg?sqp=-oaymwEkCJQDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAx37z5Mp0lWLyzE1jXYNX8-D8cJA"
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/YIrFd4uVwd4",
+          "publishedOn": "2026-10-16T20:10:16.000Z",
+          "wordCount": 3378,
+          "title": "POV: I'm Your Trip Sitter",
+          "imageUrl": "https://i.ytimg.com/vi/YIrFd4uVwd4/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLB7oTIvqMumo9pZbkq5JCWGoJqvPg"
         },
         {
-          "id": "https://www.youtube.com/shorts/u3-OGoas_6E",
+          "id": "https://www.youtube.com/shorts/Gf_5iqKPbxY",
           "author": null,
-          "description": "------------------------------------------------------Business Insider is a global newsroom covering business, technology, innovation, and the economy.Visit ...",
-          "link": "https://www.youtube.com/shorts/u3-OGoas_6E",
-          "publishedOn": "2026-12-19T17:00:08.000Z",
-          "wordCount": 3288,
-          "title": "Seven #computerscience graduates faced a tough #jobmarket. What happened next? #AI #techjobs",
-          "imageUrl": "https://i.ytimg.com/vi/u3-OGoas_6E/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDTG7ZDJLLXQZq6x0uYoF30Fj0UsQ"
+          "description": "some of my favorite Curiosity Box items (and one NEW one!) are now available individually in our shop 👉 https://www.curiositybox.com/collections/all",
+          "link": "https://www.youtube.com/shorts/Gf_5iqKPbxY",
+          "publishedOn": "2026-10-10T16:56:51.000Z",
+          "wordCount": 3677,
+          "title": "A Spooky Mathematical Coincidence",
+          "imageUrl": "https://i.ytimg.com/vi/Gf_5iqKPbxY/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDVVi5_j-mofyC-I7VRSmEwKe61Mg"
         },
         {
-          "id": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+          "id": "https://www.youtube.com/shorts/C45inxl6U10",
           "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-          "publishedOn": "2026-12-19T14:00:32.000Z",
-          "wordCount": null,
-          "title": "We Investigated Modern Slavery For 4 Years. It's Worse Than Ever",
-          "imageUrl": null
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/C45inxl6U10",
+          "publishedOn": "2026-10-08T00:03:35.000Z",
+          "wordCount": 3592,
+          "title": "The Biggest Hug",
+          "imageUrl": "https://i.ytimg.com/vi/C45inxl6U10/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuAL3GA==&rs=AOn4CLBPZoeY9ei468ZENTb0Yle3olzXtA"
         }
       ]
     }
